@@ -17,7 +17,7 @@ Documentación técnica, arquitectura y diario de resolución de problemas de mi
 
 ## 🗺️ Diagrama de Arquitectura
 
-GitHub renderiza este bloque automáticamente como un diagrama visual:
+
 
 ```mermaid
 flowchart TB
